@@ -1,0 +1,82 @@
+/* src/App.css */
+
+.hero-bg {
+  position: relative;
+}
+
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  inset: -120px;
+  background: radial-gradient(
+      circle at top left,
+      rgba(37, 99, 235, 0.3),
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(236, 72, 153, 0.22),
+      transparent 55%
+    );
+  opacity: 0.9;
+  pointer-events: none;
+  z-index: -1;
+}
+
+@keyframes wave {
+  0% {
+    transform: rotate(0deg);
+  }
+  15% {
+    transform: rotate(14deg);
+  }
+  30% {
+    transform: rotate(-8deg);
+  }
+  40% {
+    transform: rotate(14deg);
+  }
+  50% {
+    transform: rotate(-4deg);
+  }
+  60% {
+    transform: rotate(10deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.wave {
+  display: inline-block;
+  transform-origin: 70% 70%;
+  animation: wave 1.8s ease-in-out infinite;
+}
+
+/* src/App.css */
+
+.hero-bg {
+  position: relative;
+  /* REMOVE THIS LINE: */
+  /* overflow: hidden; */
+}
+
+/* keep the ::before as-is */
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  inset: -120px;
+  background: radial-gradient(
+      circle at top left,
+      rgba(37, 99, 235, 0.3),
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(236, 72, 153, 0.22),
+      transparent 55%
+    );
+  opacity: 0.9;
+  pointer-events: none;
+  z-index: -1;
+}
